@@ -186,6 +186,7 @@ call plug#begin("~/.vim/plugged")
     " show hidden files like .files or like .vimrc
     let NERDTreeShowHidden=1
 
+    Plug 'preservim/tagbar'
     " lf - integrated file manager
     " for user manual open https://github.com/ptzz/lf.vim#installation
     "Plug 'ptzz/lf.vim'
